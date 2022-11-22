@@ -1,0 +1,9 @@
+# files to skip
+__init__.py
+#.gitignore
+
+# logs and other folders
+reports/
+logs/
+build/
+dist/
